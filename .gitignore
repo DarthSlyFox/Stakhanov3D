@@ -1,0 +1,8 @@
+build/
+*.vcxproj
+*.sln
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.idb
